@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D18"/>
+      <stop offset="100%" stop-color="#171728"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#292940" stroke-width="0.8" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#grid)"/>
+  <circle cx="520" cy="80" r="140" fill="#8B5CF6" fill-opacity="0.09"/>
+  <circle cx="120" cy="340" r="130" fill="#22D3EE" fill-opacity="0.07"/>
+  <circle cx="320" cy="140" r="52" fill="#202033" stroke="url(#accent)" stroke-width="2.5"/>
+   <polygon points="320,106 330,128 354,131 336,147 341,170 320,159 299,170 304,147 286,131 310,128" fill="#22D3EE" fill-opacity="0.35" stroke="#22D3EE" stroke-width="1.8"/>
+   <path d="M292 184 L276 238 L308 224 L320 192 M348 184 L364 238 L332 224 L320 192" stroke="#8B5CF6" stroke-width="2" fill="none"/>
+  <text x="32" y="346" fill="#A78BFA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">EDITABLE PLACEHOLDER · MEDALS &amp; HONORS</text>
+  <text x="32" y="370" fill="#F5F3FF" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Awards &amp; Recognition</text>
+</svg>

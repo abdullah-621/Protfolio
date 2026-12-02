@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D18"/>
+      <stop offset="100%" stop-color="#171728"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#292940" stroke-width="0.8" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#grid)"/>
+  <circle cx="520" cy="80" r="140" fill="#8B5CF6" fill-opacity="0.09"/>
+  <circle cx="120" cy="340" r="130" fill="#22D3EE" fill-opacity="0.07"/>
+  <rect x="44" y="54" width="126" height="170" rx="12" fill="#171725" stroke="#292940" stroke-width="1.5"/>
+   <path d="M107 95 C130 112 135 152 107 185 C79 152 84 112 107 95 Z" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-width="2"/>
+   <path d="M107 104 L107 184 M107 132 L120 120 M107 148 L94 136" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round"/>
+   <path d="M180 139 L238 139" stroke="url(#accent)" stroke-width="2.2" stroke-dasharray="5 4"/>
+   <rect x="246" y="72" width="144" height="134" rx="12" fill="#202033" stroke="#8B5CF6" stroke-width="1.8"/>
+   <rect x="266" y="96" width="22" height="86" rx="4" fill="#8B5CF6" fill-opacity="0.35" stroke="#A78BFA"/>
+   <rect x="307" y="108" width="22" height="62" rx="4" fill="#8B5CF6" fill-opacity="0.55" stroke="#A78BFA"/>
+   <rect x="348" y="118" width="22" height="42" rx="4" fill="#22D3EE" fill-opacity="0.4" stroke="#22D3EE"/>
+   <path d="M400 139 L454 139" stroke="url(#accent)" stroke-width="2.2" stroke-dasharray="5 4"/>
+   <rect x="462" y="64" width="134" height="42" rx="8" fill="#171725" stroke="#292940"/>
+   <text x="480" y="90" fill="#F5F3FF" font-family="monospace" font-size="13">Tea Leaf Head</text>
+   <rect x="462" y="118" width="134" height="42" rx="8" fill="#171725" stroke="#292940"/>
+   <text x="480" y="144" fill="#F5F3FF" font-family="monospace" font-size="13">Jute Leaf Head</text>
+   <rect x="462" y="172" width="134" height="42" rx="8" fill="#171725" stroke="#22D3EE" stroke-opacity="0.7"/>
+   <text x="480" y="198" fill="#22D3EE" font-family="monospace" font-size="13">Wheat / Unified</text>
+  <text x="32" y="346" fill="#A78BFA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">COMPUTER VISION · COMPARATIVE &amp; UNIFIED PIPELINE</text>
+  <text x="32" y="370" fill="#F5F3FF" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Tea · Jute · Wheat Leaf Classification</text>
+</svg>
